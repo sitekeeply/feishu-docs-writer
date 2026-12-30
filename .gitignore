@@ -1,0 +1,13 @@
+# Local Python and macOS files
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+
+# Local credentials, config and document recovery records
+.env
+.env.*
+account.json
+.config/feishu-bot-docs/
+*.pem
+*.key
